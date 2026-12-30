@@ -1,0 +1,31 @@
+{
+  "model": "pp_dekr_s780",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "joint_F1",
+  "value": 0.9978093509419791,
+  "baseline": 0.6714652312699505,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.7715
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 00:48:14",
+  "extra": {
+    "params": 1558469,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 780,
+    "bs": 16,
+    "simple_reference": 0.6714652312699505,
+    "train_min": 6.4,
+    "peak_vram_gb": 1.06,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.0954971626400947,
+  "last10_loss": 0.03152652607920269,
+  "steps": 12000,
+  "gpu_h": 0.107,
+  "end": "2026-12-31 00:54:38"
+}
