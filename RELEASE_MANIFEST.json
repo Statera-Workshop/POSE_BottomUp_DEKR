@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_dekr_model.pth",
+      "run": "pp_dekr",
+      "sha256": "1bd8e0e2e76ec43096f11930841cdb0a6675db57958a2dd499452a124236cd82",
+      "mb": 6.3
+    }
+  ]
+}
