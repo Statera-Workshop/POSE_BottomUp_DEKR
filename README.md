@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| DEKR | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.998 | 1 / 1 |
+| DEKR | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.998 | 3 / 3 |
 
 ## Method
 
@@ -27,6 +27,10 @@ Value: joint F1: joints within 10 % of the figure height, figures matched one to
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `pp_dekr` | 0.998 | 0.672 | 0.772 | 1.350 -> 0.034 | pass |
+| 778 | `pp_dekr_s778` | 0.998 | 0.671 | 0.771 | 1.174 -> 0.031 | pass |
+| 779 | `pp_dekr_s779` | 0.997 | 0.673 | 0.773 | 1.062 -> 0.035 | pass |
+
+All 3 finished seeds: mean 0.998, range 0.997 - 0.998 (failed runs included).
 
 ![training loss](curve.png)
 
